@@ -25,15 +25,6 @@ const topics = [
   },
 ];
 
-const bureaus = [
-  { company: "BMS", product: "Cobenfy" },
-  { company: "Otsuka", product: "Abilify Maintena" },
-  { company: "Janssen", product: "Invega Sustenna / Trinza" },
-  { company: "Alkermes", product: "Aristada" },
-  { company: "Vanda", product: "Milsaperidone" },
-  { company: "AbbVie", product: "Vraylar" },
-];
-
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
   visible: { opacity: 1, y: 0 },
@@ -73,29 +64,7 @@ export default function Speaking() {
           ))}
         </div>
 
-        <motion.div
-          variants={fadeUp}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: "-80px" }}
-          transition={{ duration: 0.5 }}
-          className="mt-16"
-        >
-          <h3 className="text-center text-sm font-medium uppercase tracking-widest text-muted mb-8">
-            Speaker Bureau Affiliations
-          </h3>
-          <div className="flex flex-wrap justify-center gap-6">
-            {bureaus.map((b) => (
-              <div
-                key={b.company}
-                className="rounded-[12px] bg-surface border border-white/5 px-6 py-4 text-center"
-              >
-                <p className="text-sm font-semibold text-text">{b.company}</p>
-                <p className="text-xs text-muted mt-1">{b.product}</p>
-              </div>
-            ))}
-          </div>
-        </motion.div>
+
       </div>
     </section>
   );
