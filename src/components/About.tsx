@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Image from "next/image";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 30 },
@@ -19,8 +20,14 @@ export default function About() {
           transition={{ duration: 0.6 }}
           className="flex justify-center"
         >
-          <div className="w-full max-w-sm aspect-[3/4] rounded-[12px] bg-surface border border-white/5 flex items-center justify-center">
-            <span className="text-muted text-sm">Professional Photo</span>
+          <div className="w-full max-w-sm aspect-[3/4] rounded-[12px] overflow-hidden border border-accent/20 shadow-2xl">
+            <Image
+              src="/headshot.png"
+              alt="Dr. W. Craig Washington, Jr., MD"
+              width={400}
+              height={533}
+              className="w-full h-full object-cover object-top"
+            />
           </div>
         </motion.div>
 

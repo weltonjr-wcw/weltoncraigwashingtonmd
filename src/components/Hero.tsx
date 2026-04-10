@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Image from "next/image";
 
 export default function Hero() {
   return (
@@ -36,8 +37,15 @@ export default function Hero() {
           transition={{ duration: 0.7, delay: 0.2 }}
           className="flex justify-center md:justify-end"
         >
-          <div className="w-64 h-64 sm:w-80 sm:h-80 rounded-full bg-surface border-2 border-accent/30 flex items-center justify-center">
-            <span className="text-muted text-sm">Headshot</span>
+          <div className="w-64 h-64 sm:w-80 sm:h-80 rounded-full overflow-hidden border-2 border-accent/30 shadow-2xl">
+            <Image
+              src="/headshot.png"
+              alt="Dr. W. Craig Washington, Jr., MD"
+              width={320}
+              height={320}
+              className="w-full h-full object-cover object-top"
+              priority
+            />
           </div>
         </motion.div>
       </div>
