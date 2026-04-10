@@ -13,7 +13,7 @@ export default function Hero() {
           transition={{ duration: 0.7 }}
         >
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight tracking-tight text-text">
-            W. Craig Washington, Jr.,{" "}
+            Welton Craig Washington, Jr.,{" "}
             <span className="text-accent">MD</span>
           </h1>
           <p className="mt-4 text-lg sm:text-xl text-accent font-medium">
@@ -40,7 +40,7 @@ export default function Hero() {
           <div className="w-64 h-64 sm:w-80 sm:h-80 rounded-full overflow-hidden border-2 border-accent/30 shadow-2xl">
             <Image
               src="/headshot.png"
-              alt="Dr. W. Craig Washington, Jr., MD"
+              alt="Dr. Welton Craig Washington, Jr., MD"
               width={320}
               height={320}
               className="w-full h-full object-cover object-top"

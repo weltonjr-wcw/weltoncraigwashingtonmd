@@ -8,7 +8,7 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "W. Craig Washington, Jr., MD — Psychiatrist · Speaker · Educator",
+  title: "Welton Craig Washington, Jr., MD — Psychiatrist · Speaker · Educator",
   description:
     "Board-certified psychiatrist and speaker advancing psychiatric care through education, innovation, and evidence-based practice.",
 };

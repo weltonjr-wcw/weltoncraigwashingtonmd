@@ -23,7 +23,7 @@ export default function About() {
           <div className="w-full max-w-sm aspect-[3/4] rounded-[12px] overflow-hidden border border-accent/20 shadow-2xl">
             <Image
               src="/headshot.png"
-              alt="Dr. W. Craig Washington, Jr., MD"
+              alt="Dr. Welton Craig Washington, Jr., MD"
               width={400}
               height={533}
               className="w-full h-full object-cover object-top"
