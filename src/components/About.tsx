@@ -43,25 +43,26 @@ export default function About() {
           </h2>
           <div className="mt-6 space-y-4 text-muted leading-relaxed">
             <p>
-              W. Craig Washington, Jr., MD is a board-certified psychiatrist
-              practicing at Washtenaw County Community Mental Health (WCCMH) and
-              Hope Clinic in Ypsilanti, Michigan. His clinical work centers on
-              serving patients across the schizophrenia spectrum, with a
-              particular emphasis on long-acting injectable antipsychotics and
-              newer pharmacological treatments.
+              Dr. Washington is a clinical adjunct professor in the department of
+              psychiatry at the University of Michigan in Ann Arbor and is an
+              attending psychiatrist at Washtenaw County Community Mental Health.
+              He is an American Psychiatric Association member.
             </p>
             <p>
-              Dr. Washington is passionate about psychopharmacology education and
-              bridging the gap between emerging research and everyday clinical
-              practice. He regularly speaks to clinicians, residents, and
-              multidisciplinary teams on topics ranging from novel psychiatric
-              agents to evidence-based treatment strategies.
+              He has been awarded the Nancy C.A. Roeske, M.D. award for
+              Excellence in Medical Student Education, the Alpha Omega Alpha
+              award for Volunteer Clinical Faculty of the Year, and the Irma
+              Bland, MD Certificate of Excellence in Teaching Residents.
             </p>
             <p>
-              As a public speaker and educator, he collaborates with leading
-              pharmaceutical organizations to deliver continuing medical
-              education that equips practitioners with the knowledge to improve
-              patient outcomes.
+              He has served on the executive board of the Black Psychiatrists of
+              America and currently serves on the executive board of Physicians
+              for the Prevention of Gun Violence.
+            </p>
+            <p>
+              He completed his undergraduate training at Morehouse College and
+              both his medical training and psychiatry residency at the
+              University of Michigan.
             </p>
           </div>
         </motion.div>
